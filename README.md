@@ -53,9 +53,7 @@
 
 <div align="center">
 
-[![GitHub contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=Bhaskarroy123&bg_color=0d1117&color=c9d1d9&line=3fb950&point=3fb950&area=true&hide_border=true)](https://github.com/Bhaskarroy123)
-
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=Bhaskarroy123&show_icons=true&hide_border=true&bg_color=0d1117&title_color=3fb950&text_color=c9d1d9&icon_color=3fb950)](https://github.com/Bhaskarroy123)
+<a href="https://github.com/Bhaskarroy123"><img src="termfolio/activity.svg" alt="GitHub activity links for repositories, contributions and stars" width="100%"/></a>
 
 </div>
 
