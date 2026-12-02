@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330">
+<rect x="1" y="1" width="898" height="328" rx="14" fill="#0d1117" stroke="#30363d"/>
+<path d="M15 1h870a14 14 0 0 1 14 14v30H1V15A14 14 0 0 1 15 1" fill="#161b22"/>
+<circle cx="25" cy="23" r="6" fill="#ff5f56"/><circle cx="45" cy="23" r="6" fill="#ffbd2e"/><circle cx="65" cy="23" r="6" fill="#27c93f"/>
+<text x="450" y="27" text-anchor="middle" fill="#8b949e" font-family="monospace" font-size="13">bhaskar@github: ~/profile — zsh</text>
+<text x="32" y="82" fill="#3fb950" font-family="monospace" font-size="16" font-weight="bold">bhaskar@github</text><text x="190" y="82" fill="#8b949e" font-family="monospace" font-size="16">:~$</text><text x="225" y="82" fill="#e6edf3" font-family="monospace" font-size="16"> whoami</text>
+<text x="32" y="130" fill="#e6edf3" font-family="monospace" font-size="31" font-weight="bold">Bhaskar Roy</text>
+<text x="32" y="160" fill="#8b949e" font-family="monospace" font-size="16">Data Science Student  /  ML &amp; AI Explorer  /  Developer</text>
+<path d="M32 183H868" stroke="#30363d"/>
+<text x="32" y="218" fill="#3fb950" font-family="monospace" font-size="14">$ focus --current</text>
+<text x="32" y="248" fill="#c9d1d9" font-family="monospace" font-size="14">[01] Machine Learning &amp; Deep Learning</text>
+<text x="32" y="273" fill="#c9d1d9" font-family="monospace" font-size="14">[02] Data Analysis &amp; Feature Engineering</text>
+<text x="32" y="298" fill="#c9d1d9" font-family="monospace" font-size="14">[03] Cloud Deployment &amp; DevOps</text>
+<rect x="330" y="287" width="9" height="15" fill="#3fb950"><animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></rect>
+<text x="868" y="305" text-anchor="end" fill="#3fb950" font-family="monospace" font-size="12">STATUS: LEARNING / BUILDING</text>
+</svg>
