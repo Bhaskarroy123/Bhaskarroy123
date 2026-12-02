@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230">
+<rect x="1" y="1" width="898" height="228" rx="14" fill="#0d1117" stroke="#30363d"/><path d="M15 1h870a14 14 0 0 1 14 14v30H1V15A14 14 0 0 1 15 1" fill="#161b22"/>
+<circle cx="25" cy="23" r="6" fill="#ff5f56"/><circle cx="45" cy="23" r="6" fill="#ffbd2e"/><circle cx="65" cy="23" r="6" fill="#27c93f"/>
+<text x="450" y="27" text-anchor="middle" fill="#8b949e" font-family="monospace" font-size="13">bhaskar@github: ~/toolkit</text>
+<text x="30" y="73" fill="#3fb950" font-family="monospace" font-size="15">$ load --toolkit</text>
+<g font-family="monospace" font-size="14" fill="#c9d1d9">
+<rect x="30" y="92" width="190" height="42" rx="8" fill="#161b22" stroke="#30363d"/><text x="48" y="118">Python</text>
+<rect x="235" y="92" width="190" height="42" rx="8" fill="#161b22" stroke="#30363d"/><text x="253" y="118">Java</text>
+<rect x="440" y="92" width="190" height="42" rx="8" fill="#161b22" stroke="#30363d"/><text x="458" y="118">SQL</text>
+<rect x="645" y="92" width="225" height="42" rx="8" fill="#161b22" stroke="#30363d"/><text x="663" y="118">Pandas / NumPy</text>
+<rect x="30" y="148" width="190" height="42" rx="8" fill="#161b22" stroke="#30363d"/><text x="48" y="174">TensorFlow / Keras</text>
+<rect x="235" y="148" width="190" height="42" rx="8" fill="#161b22" stroke="#30363d"/><text x="253" y="174">scikit-learn</text>
+<rect x="440" y="148" width="190" height="42" rx="8" fill="#161b22" stroke="#30363d"/><text x="458" y="174">Flask / Docker</text>
+<rect x="645" y="148" width="225" height="42" rx="8" fill="#161b22" stroke="#30363d"/><text x="663" y="174">AWS / GitHub Actions</text>
+</g></svg>
